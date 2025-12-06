@@ -1,0 +1,18 @@
+
+
+
+// Instantiate the module
+TIA instance_name (
+    .OSC_XYLO(OSC_XYLO), 
+    .OSC_VAR(OSC_VAR), 
+    .OSC_2CB(OSC_2CB), 
+    .XTAL(XTAL), 
+    .SYNC(SYNC), 
+    .nBLK(nBLK), 
+    .LUM(LUM), 
+    .COLOR(COLOR), 
+    .LED(LED), 
+    .DEBUG(DEBUG)
+    );
+
+

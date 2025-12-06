@@ -1,0 +1,28 @@
+Command line:
+   NOR2_isim_beh.exe
+     -simmode  gui
+     -simrunnum  0
+     -socket  38964
+
+Tue Aug 31 08:44:16 2021
+
+
+ Elaboration Time: 0.03 sec
+
+ Current Memory Usage: 198.578 Meg
+
+ Total Signals          : 16
+ Total Nets             : 16
+ Total Signal Drivers   : 6
+ Total Blocks           : 2
+ Total Primitive Blocks : 2
+ Total Processes        : 7
+ Total Traceable Variables  : 18
+ Total Scalar Nets and Variables : 96
+
+ Total Simulation Time: 0.03 sec
+
+ Current Memory Usage: 276.177 Meg
+
+Tue Aug 31 09:06:48 2021
+

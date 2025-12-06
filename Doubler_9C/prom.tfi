@@ -1,0 +1,10 @@
+
+
+
+// Instantiate the module
+prom instance_name (
+    .ADDR(ADDR), 
+    .DATA(DATA)
+    );
+
+

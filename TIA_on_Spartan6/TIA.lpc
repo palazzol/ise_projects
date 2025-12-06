@@ -1,0 +1,24 @@
+# TIA.lpc  
+#   The constraints in this file were created simply to be viewed.  
+#   If you wish to use these constraints, please copy them into your  
+#   project's constraint file. If you do not have a project constraints  
+#   file yet, please use the "Project->New Source" menu to create one.
+
+
+
+#pin2ucf - Thu Sep 17 20:02:33 2020
+#The following constraints were newly added
+NET "LUM<0>" LOC = P56;
+NET "LUM<1>" LOC = P69;
+NET "LUM<2>" LOC = P63;
+NET "nBLK" LOC = P68;
+NET "DEBUG<0>" LOC = P47;
+NET "DEBUG<1>" LOC = P48;
+NET "OSC_VAR" LOC = P183;
+NET "LED<0>" LOC = P146;
+NET "LED<1>" LOC = P147;
+NET "COLOR" LOC = P62;
+NET "OSC_XYLO" LOC = P181;
+NET "SYNC" LOC = P65;
+NET "OSC_2CB" LOC = P184;
+NET "XTAL" LOC = P72;

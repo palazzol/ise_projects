@@ -1,0 +1,29 @@
+Pin Freeze File:  version P.20131013
+
+957244 XC9572-10-PC44
+ADDR<0> S:PIN38
+ADDR<1> S:PIN8
+ADDR<2> S:PIN20
+ADDR<3> S:PIN26
+ADDR<4> S:PIN36
+ADDR<5> S:PIN4
+ADDR<6> S:PIN28
+ADDR<7> S:PIN43
+DATA<0> S:PIN24
+DATA<1> S:PIN1
+DATA<2> S:PIN11
+DATA<3> S:PIN35
+
+
+;The remaining section of the .gyd file is for documentation purposes only.
+;It shows where your internal equations were placed in the last successful fit.
+
+PARTITION FB1_2 DATA_1_OBUF
+
+PARTITION FB2_2 DATA_3_OBUF
+
+PARTITION FB3_2 DATA_2_OBUF
+
+PARTITION FB4_2 DATA_0_OBUF
+
+

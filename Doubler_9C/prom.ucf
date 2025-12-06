@@ -1,0 +1,12 @@
+NET "DATA<1>" LOC = "1";
+NET "ADDR<5>" LOC = "4";
+NET "ADDR<1>" LOC = "8";
+NET "DATA<2>" LOC = "11";
+NET "ADDR<2>" LOC = "20";
+NET "DATA<0>" LOC = "24";
+NET "ADDR<3>" LOC = "26";
+NET "ADDR<6>" LOC = "28";
+NET "DATA<3>" LOC = "35";
+NET "ADDR<4>" LOC = "36";
+NET "ADDR<0>" LOC = "38";
+NET "ADDR<7>" LOC = "43";

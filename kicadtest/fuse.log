@@ -1,0 +1,54 @@
+Running: /opt/Xilinx/14.7/ISE_DS/ISE/bin/lin64/unwrapped/fuse -intstyle ise -incremental -lib unisims_ver -lib unimacro_ver -lib xilinxcorelib_ver -lib secureip -o /home/ise/ise_projects/kicadtest/servo_isim_beh.exe -prj /home/ise/ise_projects/kicadtest/servo_beh.prj work.servo work.glbl 
+ISim P.20131013 (signature 0xfbc00daa)
+Number of CPUs detected in this system: 1
+Turning on mult-threading, number of parallel sub-compilation jobs: 0 
+Determining compilation order of HDL files
+Analyzing Verilog file "/home/ise/ise_projects/kicadtest/synthesis_defs.v" into library work
+Analyzing Verilog file "/home/ise/ise_projects/kicadtest/divby3test.v" into library work
+Analyzing Verilog file "/home/ise/ise_projects/kicadtest/clkgen.v" into library work
+Analyzing Verilog file "/home/ise/ise_projects/kicadtest/servo.v" into library work
+Analyzing Verilog file "/opt/Xilinx/14.7/ISE_DS/ISE//verilog/src/glbl.v" into library work
+Starting static elaboration
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 25: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 26: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 27: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 28: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 29: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 31: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 32: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 33: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 34: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 35: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 37: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 41: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 42: Cannot find port Y on this module
+WARNING:HDLCompiler:267 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 43: Cannot find port Y on this module
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 25: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 25: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 26: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 26: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 27: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 27: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 28: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 28: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 29: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 29: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 31: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 31: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 32: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 32: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 33: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 33: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 34: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 34: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 35: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 35: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 37: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 37: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 41: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 41: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 42: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 42: Port O is not connected to this instance
+ERROR:HDLCompiler:25 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 43: Module <XNOR2> does not have a port named <A>.
+WARNING:HDLCompiler:1016 - "/home/ise/ise_projects/kicadtest/divby3test.v" Line 43: Port O is not connected to this instance
+ERROR:Simulator:778 - Static elaboration of top level Verilog design unit(s) in library work failed

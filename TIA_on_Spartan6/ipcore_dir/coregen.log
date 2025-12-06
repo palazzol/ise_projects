@@ -1,0 +1,105 @@
+Welcome to Xilinx CORE Generator.
+Help system initialized.
+The IP Catalog has been reloaded.
+Opening project file /home/ise/ise_projects/TIA_on_Spartan6/TIA.cgp.
+WARNING:coreutil:928 - Unable to find 'xilinx.com:ip:dcm_sp_v13_1:1.0' within
+   repository.
+ERROR:sim:879 - Part 'xc6slx9-3tqg144' is not valid for component
+   'xilinx.com:ip:dcm_sp:13.1'.
+WARNING:sim:863 - Failed to create component instance for XAW file
+   '/home/ise/ise_projects/TIA_on_Spartan6/clkgen.xaw' during project migration.
+Recustomize and Generate (Under Original Project Settings)INFO:sim:172 - Generating IP...
+Cancelled executing Tcl generator.
+Recustomize and Generate (Under Original Project Settings)INFO:sim:172 - Generating IP...
+Cancelled executing Tcl generator.
+Recustomize and Generate (Under Original Project Settings)INFO:sim:172 - Generating IP...
+WARNING:sim - A core named 'mult147div55' already exists in the project. Output
+   products for this core may be overwritten.
+Resolving generics for 'mult147div55'...
+WARNING:sim - A core named 'mult147div55' already exists in the project. Output
+   products for this core may be overwritten.
+Applying external generics to 'mult147div55'...
+Delivering associated files for 'mult147div55'...
+WARNING:sim - Component clk_wiz_v3_6 does not have a valid model name for
+   Verilog synthesis
+Delivering EJava files for 'mult147div55'...
+Delivered 3 files into directory
+/home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult147div55
+Delivered 1 file into directory
+/home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult147div55
+Generating ASY schematic symbol...
+Loading device for application Rf_Device from file '6slx9.nph' in environment
+/opt/Xilinx/14.7/ISE_DS/ISE/.
+INFO:sim:949 - Finished generation of ASY schematic symbol.
+Generating ISE project...
+XCO file found: mult147div55.xco
+XMDF file found: mult147div55_xmdf.tcl
+Adding /home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult147div55.asy -view all
+-origin_type imported
+Adding /home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult147div55.ucf -view all
+-origin_type created
+Adding /home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult147div55.v -view all
+-origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "/home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult147div55.v" into library
+   work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding /home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult147div55.veo -view all
+-origin_type imported
+INFO:TclTasksC:2116 - The automatic calculation of top has been turned-off.
+   Please set the new top explicitly by running the "project set top" command.
+   To re-calculate the new top automatically, set the "Auto Implementation Top"
+   property to true.
+Top level has been set to "/mult147div55"
+Generating README file...
+Generating FLIST file...
+INFO:sim:948 - Finished FLIST file generation.
+Launching README viewer...
+Moving files to output directory...
+Finished moving files to output directory
+Saved CGP file for project 'TIA'.
+Recustomize and Generate (Under Original Project Settings)INFO:sim:172 - Generating IP...
+WARNING:sim - A core named 'mult3div2' already exists in the project. Output
+   products for this core may be overwritten.
+Resolving generics for 'mult3div2'...
+WARNING:sim - A core named 'mult3div2' already exists in the project. Output
+   products for this core may be overwritten.
+Applying external generics to 'mult3div2'...
+Delivering associated files for 'mult3div2'...
+WARNING:sim - Component clk_wiz_v3_6 does not have a valid model name for
+   Verilog synthesis
+Delivering EJava files for 'mult3div2'...
+Delivered 3 files into directory
+/home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult3div2
+Delivered 1 file into directory
+/home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult3div2
+Generating ASY schematic symbol...
+INFO:sim:949 - Finished generation of ASY schematic symbol.
+Generating ISE project...
+XCO file found: mult3div2.xco
+XMDF file found: mult3div2_xmdf.tcl
+Adding /home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult3div2.asy -view all
+-origin_type imported
+Adding /home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult3div2.ucf -view all
+-origin_type created
+Adding /home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult3div2.v -view all
+-origin_type created
+INFO:HDLCompiler:1845 - Analyzing Verilog file
+   "/home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult3div2.v" into library
+   work
+INFO:ProjectMgmt - Parsing design hierarchy completed successfully.
+Adding /home/ise/ise_projects/TIA_on_Spartan6/tmp/_cg/mult3div2.veo -view all
+-origin_type imported
+INFO:TclTasksC:2116 - The automatic calculation of top has been turned-off.
+   Please set the new top explicitly by running the "project set top" command.
+   To re-calculate the new top automatically, set the "Auto Implementation Top"
+   property to true.
+Top level has been set to "/mult3div2"
+Generating README file...
+Generating FLIST file...
+INFO:sim:948 - Finished FLIST file generation.
+Launching README viewer...
+Moving files to output directory...
+Finished moving files to output directory
+Saved CGP file for project 'TIA'.
+Closed project file.
